@@ -1,0 +1,7 @@
+.btn {
+    @apply px-3 py-1 rounded-md font-sans font-bold bg-gray-200 hover:bg-gray-50 transition-colors shadow-inner;
+}
+
+.active {
+    @apply bg-white shadow-2xl;
+}
